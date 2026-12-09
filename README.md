@@ -1,2 +1,2 @@
-# knowledge-base-data
+# knowledge-data
 Structured data of knowledge
